@@ -9,4 +9,4 @@ plotly==5.14.1
 python_binance==1.0.17
 python_telegram_bot==20.2
 tweepy==4.13.0
-pytest==7.3.1
+pytest==9.0.3
